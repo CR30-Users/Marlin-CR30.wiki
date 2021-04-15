@@ -1,8 +1,9 @@
 Welcome to the Marlin-CR30 wiki!
 
 # Creality 4.2.10 board UART mod
-
+![](https://github.com/adelyser/pics/blob/master/CR-30/Creality-4.2.10-wired.jpg)
 ## Hardware modification
+![](https://github.com/adelyser/pics/blob/master/CR-30/Creality-4.2.10-diagram.jpg)
 Steps:
 1. Remove 4 resistors: R17, R18, R19, R20
 2. Solder a wire to the pad from the above resistors, closest pad to the driver.
