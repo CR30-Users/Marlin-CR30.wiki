@@ -9,16 +9,16 @@ Steps:
 3. Connect the other ends of the wires to pins on the board according to the pictures. I used the 2 center pins of P3 and the IN and OUT pins of P1 (labled on the bottom of the board).
 
 ## Firmware modification
-In `Configuration.h`:
-1. Change TMC2208_STANDALONE to TMC2208 for the X, Y, Z and E0 steppers.
+**In `Configuration.h`:**
+* Change TMC2208_STANDALONE to TMC2208 for the X, Y, Z and E0 steppers.
 
-In `src/pins/stm32f1/pins_CREALITY_V4210.h`:
-1. Disable the BL_TOUCH pins:
+**In `src/pins/stm32f1/pins_CREALITY_V4210.h`:**
+* Disable the BL_TOUCH pins:
 ```
 //#define SERVO0_PIN                          PB0   // BLTouch OUT
 //#define Z_MIN_PROBE_PIN                     PB1   // BLTouch IN
 ```
-2. Add the pin definitions for the serial connections as follows:
+* Add the pin definitions for the serial connections as follows:
 
 ```
 #if HAS_TMC_UART
