@@ -12,3 +12,5 @@ Now, simply unplug the fan connectors from the mainboard and move them as follow
 
 1. Move the plug from FAN1 to K-FAN2
 1. Move the plug from FAN2 to K-FAN3
+
+![](https://github.com/adelyser/pics/blob/master/CR-30/CR-30%20Controlled%20Fan%20mod.jpg)
