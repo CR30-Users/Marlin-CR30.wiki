@@ -7,5 +7,5 @@ This firmware works with the fans in both the factory location and also with the
 
 Now, simply unplug the fan connectors from the mainboard and move them as follows:
 
-FAN1 -> K-FAN2
-FAN2 -> K-FAN3
+* Move the plug from FAN1 to K-FAN2
+* Move the plug from FAN2 to K-FAN3
