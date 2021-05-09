@@ -14,9 +14,23 @@ Steps:
 3. Connect the other ends of the wires to pins on the board according to the pictures. I used the 2 center pins of P3 and the IN and OUT pins of P1 (labled on the bottom of the board).
 
 ## Firmware modification
+### Grab the latest firmware from [kageurufu's CR-30 firmware](https://github.com/kageurufu/Marlin-CR30/releases)
 **In `Configuration.h`:**
-* Change TMC2208_STANDALONE to TMC2208 for the X, Y, Z and E0 steppers.
+* Change TMC2208_STANDALONE to TMC2208 for the X, Y, Z and E0 steppers:
+```
+#define X_DRIVER_TYPE  TMC2208
+#define Y_DRIVER_TYPE  TMC2208
+#define Z_DRIVER_TYPE  TMC2208
+#define E0_DRIVER_TYPE TMC2208
+```
 
+**In `Configuration_adv.h`:**
+* Enable LIN_ADVANCE:
+```
+#define LIN_ADVANCE
+```
+
+### NOTE: The following is already done in kageurufu's firmware and is only for reference.
 **In `src/pins/stm32f1/pins_CREALITY_V4210.h`:**
 * Disable the BL_TOUCH pins:
 ```
