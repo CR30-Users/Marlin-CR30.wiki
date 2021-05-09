@@ -30,7 +30,7 @@ Steps:
 #define LIN_ADVANCE
 ```
 
-### NOTE: The following is already done in kageurufu's firmware and is only for reference.
+### NOTE: The following is already done in kageurufu's firmware linked above and is only for reference.
 **In `src/pins/stm32f1/pins_CREALITY_V4210.h`:**
 * Disable the BL_TOUCH pins:
 ```
@@ -56,3 +56,7 @@ Steps:
   #define TMC_BAUD_RATE                    19200
 #endif
 ```
+
+## Printer setup
+* After flashing the printer with the compiled firmware, go to `Configuration -> Advanced Settings -> TMC Drivers -> Stepping Mode` and disable Stealthchop for the E driver.
+* Then go to `Configuration -> Advanced Settings' and select `Save Settings` so the TMC driver settings persist.
