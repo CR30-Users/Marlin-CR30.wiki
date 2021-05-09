@@ -25,7 +25,7 @@ Steps:
 ```
 
 **In `Configuration_adv.h`:**
-* Enable LIN_ADVANCE:
+* Uncomment `//#define LIN_ADVANCE`:
 ```
 #define LIN_ADVANCE
 ```
