@@ -1,4 +1,3 @@
-# Creality 4.2.10 board UART mod
 This modification enables UART communication with the on-board TMC2208 stepper drivers. Enabling the UART comms allows:
 * Stepper currents to be changed with the M906 command.
 * Linear Advance by disabling StealthChop with the M569 command.
